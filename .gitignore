@@ -1,0 +1,22 @@
+# Dependencies & Build Outputs
+node_modules/
+studio/node_modules/
+studio/dist/
+*.tsbuildinfo
+
+# Secrets & Local Credentials (NEVER COMMIT)
+.env
+.env.*
+*secret*
+*credential*
+gcp-sa*.json
+*.pem
+*.key
+
+# OS / Editor Artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
